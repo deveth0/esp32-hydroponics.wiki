@@ -1,0 +1,7 @@
+# Setup
+
+## Wifi
+
+## MQTT
+
+## ??

@@ -8,7 +8,7 @@ You need to calibrate your pH Sensor to at least one known value (usually around
 
 The following Sketch outputs the pH value and simplifies the process:
 
-`
+```
 const int potPin=32;
 float ph;
 int Value=0;
@@ -58,4 +58,5 @@ uint16_t readAverage(uint8_t pin, uint8_t number)
     delay(100);
   }
   return read / number;
-}`
+}
+```

@@ -3,7 +3,7 @@
 ## What you need
 
 * 1x ESP32 D1 Mini
-* 1x 5V pH Sensor (e.g. https://www.amazon.de/dp/B08SW89XKQ + https://www.amazon.de/dp/B08T5WBZWM) 
+* 1x 5V pH Sensor (e.g. [DFRobot Gravity Meter Kit v2](https://www.berrybase.de/dfrobot-gravity-analoger-ph-sensor/meter-kit-v2)) 
 * 1x 5V TDS Sensor (e.g. https://www.amazon.de/dp/B08KXRHK7H)
 * 1x DS18B20 Sensor (waterproof, e.g. https://www.amazon.de/dp/B075FV3PQR)
 * 1x BMP280 breakout board (e.g. https://www.amazon.de/dp/B07FS3QQFH)

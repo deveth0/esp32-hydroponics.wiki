@@ -4,7 +4,8 @@
 
 * 1x ESP32 D1 Mini
 * 1x 5V pH Sensor (e.g. [DFRobot Gravity Meter Kit v2](https://www.berrybase.de/dfrobot-gravity-analoger-ph-sensor/meter-kit-v2)) 
-* 1x 5V TDS Sensor (e.g. https://www.amazon.de/dp/B08KXRHK7H)
+* 1x 5V TDS Sensor (e.g. [Gravity: Analog TDS Sensor/ Meter for Arduino](https://www.dfrobot.com/product-1662.html))
+* 1x Analog Signal Isolator to prevent mixup between TDS + pH Sensor values (e.g. [Gravity: Analog Signal Isolator](https://www.dfrobot.com/product-1621.html))
 * 1x DS18B20 Sensor (waterproof, e.g. https://www.amazon.de/dp/B075FV3PQR)
 * 1x BMP280 breakout board (e.g. https://www.amazon.de/dp/B07FS3QQFH)
 * 1x HC-SR04 Ultrasonic sensor (e.g. https://www.amazon.de/dp/B07MPZR59P)

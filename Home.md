@@ -1,4 +1,5 @@
 # ESP32 Hydroponics
+![logo](https://user-images.githubusercontent.com/1718655/235879466-093d8c52-8575-4717-91ee-c37e92816acd.png)
 
 Based on some research and other projects I decided to build a Controller for a Hydroponics system that can be used indoor and outdoor to control an NFT hydroponic system. 
 

@@ -10,7 +10,7 @@
 * 1x BMP280 breakout board (e.g. https://www.amazon.de/dp/B07FS3QQFH)
 * 1x HC-SR04 Ultrasonic sensor (e.g. https://www.amazon.de/dp/B07MPZR59P)
 * 1x MP1584EN Buck converter (e.g. https://www.amazon.de/dp/B07MY2XP21)
-* 3x N-Channel logic level Mosfets (e.g. IRL3103)
+* 2x N-Channel logic level Mosfets (e.g. IRL3103) used for pH Sensor and Pump
 * 1x Flyback diode (e.g. SR560 or larger)
 * 3x 1k Ohm resistors
 * 3x 10k Ohm resitors
